@@ -1,0 +1,10 @@
+```text
+tensorflow
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+librosa
+tqdm
+resampy
